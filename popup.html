@@ -1,0 +1,34 @@
+<html>
+    <head>
+        <script>
+            function f1()
+            {
+                alert('welcome user');
+            }
+            function f2()
+            {
+                var res=confirm('Do you want to continue?')
+                if(res==true)
+                {
+                    alert('Thank you..!!!');
+                    return true;
+                }
+                else
+                {
+                    alert('Try again');
+                    return false;
+                }
+            }
+            function f3()
+            {
+                var res=prompt('Enter your name','ABC');
+                alert('welcome '+res);
+            }
+        </script>
+    </head>
+    <body>
+        <button onclick="f1()">alert</button>
+        <button onclick="f2()">confirm</button>
+        <button onclick="f3()">prompt</button>
+    </body>
+</html>
