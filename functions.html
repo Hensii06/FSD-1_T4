@@ -1,0 +1,62 @@
+<html>
+    <head>
+        <script>
+            function test()
+            {
+                alert('Hello');
+            }
+
+            function add(x,y)
+            {
+                return x+y;
+            }
+
+            function test1()
+            {
+                var res=add(2,3);
+                alert('Addition is '+res);
+            }
+
+            function test(n)
+            {
+                alert('Hello '+n);
+            }
+
+            
+            //self inwalking function
+            ( function ()
+            {
+                console.log('Temp');
+            })();
+            // output: Temp
+ 
+
+            // on page load
+            ( function ()
+            {
+                alert('Temp');
+            })();
+
+
+            function my(a)
+            {
+                return a*a;
+            }
+            console.log(my(3));
+            // output: 9
+
+
+            var x=function my(a)
+            {
+                return a*a;
+            }
+            console.log(x(3));
+            // output: 9
+        </script>
+    </head>
+    <body>
+        <button onclick="test()">Click</button>
+        <button onclick="test1()">Click here</button>
+        <button onclick="test('Urpit')">Hello</button>
+    </body>
+</html>
