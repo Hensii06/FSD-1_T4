@@ -1,0 +1,30 @@
+<html>
+    <body>
+        <p onmouseover="omo(this)" onmouseout="omout(this)">Mouse Over/Out</p>
+        <div onmousedown="this.innerHTML='Mouse down'; 
+        this.style.backgroundColor='lightblue'; this.style.color='red';"
+        onmouseup="mup(this)">Mouse up/down</div>
+        <h2 onclick="this.style.textTransform='uppercase'; 
+        this.innerHTML='Clicked';">Click Event</h2>
+        <script>
+            function omo(e)
+            {
+                e.innerHTML='Mouse over';
+                e.style.textAlign='center';
+                e.style.color='green';
+            }
+            function omout(e)
+            {
+                e.innerHTML='<b>Mouse out</b>';
+                e.style.textAlign='right';
+                e.style.fontSize='40px';
+            }
+            function mup(e)
+            {
+                e.innerHTML='Mouse up';
+                e.style.border='7px dashed red';
+                e.style.backgroundColor='lightgreen';
+            }
+        </script>
+    </body>
+</html>
