@@ -1,0 +1,32 @@
+<html>
+    <head></head>
+    <body>
+        <P class="test">Hello</P>
+        <P class="test" id="i1">Good Morning</P>
+        <h3 class="test" id="i2">B2 Students</h3>
+        <h3>DOM Manipulation</h3>
+        <button onclick="change()">Change</button>
+        <script>
+            function change()
+            {
+                var v=document.getElementsByClassName('test');
+                console.log(v);
+                v[1].innerHTML='Updated by index';
+
+                for(var i of v)
+                {
+                    i.innerHTML='Updated by for...of';
+                    i.style.color='green';
+                    i.style.fontSize='35px';
+                }
+            }
+
+            var x=document.querySelectorAll('h3');
+            for(var j=0;j<x.length;j++)
+            {
+                x[j].style.backgroundColor='lightgreen';
+                x[j].innerHTML='Updated Text';
+            }
+        </script>
+    </body>
+</html>
